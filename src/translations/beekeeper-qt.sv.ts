@@ -6,7 +6,7 @@
     <message>
         <location filename="../gui/delegates/cpuusagemeter.cpp" line="17"/>
         <source>CPU: %1%</source>
-        <translation type="unfinished"></translation>
+        <translation>CPU: %1%</translation>
     </message>
 </context>
 <context>
@@ -176,7 +176,7 @@
     <message>
         <location filename="../gui/mainwindow.cpp" line="276"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Varning</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="292"/>

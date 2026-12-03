@@ -24,7 +24,7 @@
     <message>
         <location filename="../gui/buttonhandlers.cpp" line="342"/>
         <source>No selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Valikut pole</translation>
     </message>
     <message>
         <location filename="../gui/buttonhandlers.cpp" line="343"/>
@@ -47,7 +47,7 @@
     <message>
         <location filename="../gui/buttonhandlers.cpp" line="351"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Kas sa soovid jätkata?</translation>
     </message>
     <message>
         <location filename="../gui/buttonhandlers.cpp" line="355"/>
@@ -87,7 +87,7 @@
     <message>
         <location filename="../gui/mainwindow.cpp" line="69"/>
         <source>Setup</source>
-        <translation type="unfinished"></translation>
+        <translation>Seadistused</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="70"/>
@@ -318,28 +318,28 @@ Pro tip: you can install beekeeper-qt right after installing your Linux to reduc
     <message>
         <location filename="../gui/setupdialog.cpp" line="162"/>
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Nõustu</translation>
     </message>
     <message>
         <location filename="../gui/setupdialog.cpp" line="167"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Katkesta</translation>
     </message>
     <message>
         <location filename="../gui/setupdialog.cpp" line="187"/>
         <location filename="../gui/setupdialog.cpp" line="203"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Viga</translation>
     </message>
     <message>
         <location filename="../gui/setupdialog.cpp" line="188"/>
         <source>Cannot start root shell. Exiting setup.</source>
-        <translation type="unfinished"></translation>
+        <translation>Juurkasutaja õigustes kesta käivitamine ei õnnestu. Väljun seadistusest.</translation>
     </message>
     <message>
         <location filename="../gui/setupdialog.cpp" line="204"/>
         <source>Internal error: no main window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sisemine viga: põhiakent ei leidu.</translation>
     </message>
 </context>
 <context>
@@ -347,7 +347,7 @@ Pro tip: you can install beekeeper-qt right after installing your Linux to reduc
     <message>
         <location filename="../gui/delegates/uuidcolumn.cpp" line="57"/>
         <source>UUID copied to clipboard.</source>
-        <translation type="unfinished"></translation>
+        <translation>UUID on kopeeritud lõikelauale.</translation>
     </message>
 </context>
 <context>
@@ -464,22 +464,22 @@ Pro tip: you can install beekeeper-qt right after installing your Linux to reduc
         <location filename="../core/clauses/bk-clauses-registry.cpp" line="95"/>
         <location filename="../core/clauses/bk-clauses-registry.cpp" line="115"/>
         <source>UUID</source>
-        <translation type="unfinished"></translation>
+        <translation>UUID</translation>
     </message>
     <message>
         <location filename="../core/clauses/bk-clauses-handlers.cpp" line="386"/>
         <source>LABEL</source>
-        <translation type="unfinished"></translation>
+        <translation>SILT</translation>
     </message>
     <message>
         <location filename="../core/clauses/bk-clauses-handlers.cpp" line="387"/>
         <source>STATUS</source>
-        <translation type="unfinished"></translation>
+        <translation>OLEK</translation>
     </message>
     <message>
         <location filename="../core/clauses/bk-clauses-handlers.cpp" line="437"/>
         <source>Error: UUID not specified</source>
-        <translation type="unfinished"></translation>
+        <translation>Viga: UUID on määratlemata</translation>
     </message>
     <message>
         <location filename="../core/clauses/bk-clauses-handlers.cpp" line="483"/>
@@ -590,12 +590,12 @@ Options --algorithm / --algo and --level override presets given by --compression
     <message>
         <location filename="../core/clauses/bk-clauses-registry.cpp" line="126"/>
         <source>Add or remove filesystems from the autostart file</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisa failisüsteeme automaatse käivituse faili või eemalda neid sealt</translation>
     </message>
     <message>
         <location filename="../core/clauses/bk-clauses-registry.cpp" line="157"/>
         <source>Show help information</source>
-        <translation type="unfinished"></translation>
+        <translation>Näita abiteavet</translation>
     </message>
 </context>
 <context>
@@ -646,7 +646,7 @@ Options --algorithm / --algo and --level override presets given by --compression
     <message>
         <location filename="../gui/help/texts.cpp" line="13"/>
         <source>select all filesystems.</source>
-        <translation type="unfinished"></translation>
+        <translation>vali kõik failisüsteemid.</translation>
     </message>
     <message>
         <location filename="../gui/help/texts.cpp" line="14"/>
@@ -998,12 +998,12 @@ Options --algorithm / --algo and --level override presets given by --compression
     <message>
         <location filename="../gui/refreshfilesystems_helpers.cpp" line="72"/>
         <source>Failed to run</source>
-        <translation type="unfinished"></translation>
+        <translation>Käivitamine ei õnnestunud</translation>
     </message>
     <message>
         <location filename="../gui/refreshfilesystems_helpers.cpp" line="73"/>
         <source>Not configured</source>
-        <translation type="unfinished"></translation>
+        <translation>Pole seadistatud</translation>
     </message>
     <message>
         <location filename="../gui/refreshfilesystems_helpers.cpp" line="83"/>

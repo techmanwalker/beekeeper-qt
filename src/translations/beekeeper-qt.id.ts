@@ -224,7 +224,7 @@ Pasang dari: </translation>
     <message>
         <location filename="../cli/beekeeperman.cpp" line="62"/>
         <source>If you see this string translated, translations are being applied to CLI!</source>
-        <translation type="unfinished"></translation>
+        <translation>Kalau kamu melihat string ini diterjemahkan, berarti terjemahan sudah diterapkan ke CLI!</translation>
     </message>
 </context>
 <context>
